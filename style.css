@@ -101,7 +101,6 @@ header {
 }
 
 .grid-card:hover {
-    transform: translateY(-5px);
     border-color: #fca311;
 }
 
